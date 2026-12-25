@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#101c29">
+  <title>Коледна изненада за теб 🌹</title>
+  <meta name="description" content="Една коледна роза. Едно тайно послание. Докосни и открий вълшебството.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="bg_BG">
+  <meta property="og:title" content="Коледна изненада за теб 🌹">
+  <meta property="og:description" content="Една коледна роза. Едно тайно послание. Докосни и открий вълшебството.">
+  <meta property="og:url" content="https://ilkoiliev.github.io/christmas-magic/">
+  <meta property="og:image" content="https://ilkoiliev.github.io/christmas-magic/assets/preview.jpg">
+  <meta property="og:image:secure_url" content="https://ilkoiliev.github.io/christmas-magic/assets/preview.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Червена роза и тайно писмо в заснежена градина">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://ilkoiliev.github.io/christmas-magic/assets/preview.jpg">
+  <link rel="canonical" href="https://ilkoiliev.github.io/christmas-magic/">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/animation.js" defer></script>
+</head>
+<body>
+  <main class="garden" id="garden">
+    <div class="backdrop" aria-hidden="true"></div>
+    <div class="shade" aria-hidden="true"></div>
+    <canvas id="snow" aria-hidden="true"></canvas>
+    <canvas id="magic" aria-hidden="true"></canvas>
+    <nav class="controls" aria-label="Управление на картичката">
+      <button id="sound" class="control" type="button" aria-pressed="true" aria-label="Музика включена">♫ Музика</button>
+      <button id="replay" class="control" type="button" hidden>↻ Отначало</button>
+    </nav>
+
+    <section class="scene active" id="welcome" aria-hidden="false">
+      <div class="welcome-content">
+        <p class="eyebrow">Коледна изненада</p>
+        <h1>Една роза.<br><em>Едно тайно послание.</em></h1>
+        <p class="welcome-line">В зимната градина те очаква вълшебство…</p>
+        <button id="start" type="button" class="primary">Открий изненадата <span aria-hidden="true">❦</span></button>
+        <p class="audio-help">Докосни, за да започне и музиката.</p>
+      </div>
+    </section>
+
+    <section class="scene" id="walk" aria-hidden="true" inert>
+      <div class="story center">
+        <p>Сред хилядите коледни светлини има една, запалена специално за теб…</p>
+      </div>
+    </section>
+
+    <section class="scene" id="bud" aria-hidden="true" inert>
+      <div class="story top">
+        <p>Дори през най-студената зима има нещо, което може да стопли сърцето…</p>
+      </div>
+      <button id="touchRose" class="rose-target" type="button" aria-label="Докосни розата, за да разцъфне" disabled>
+        <span class="rose-aura"></span>
+        <img src="assets/bud.webp" alt="" class="bud-image" draggable="false">
+        <span class="action-label">Докосни розата <span aria-hidden="true">❦</span></span>
+      </button>
+    </section>
+
+    <section class="scene" id="bloom" aria-hidden="true" inert>
+      <div class="bloom-text">
+        <p>Понякога чудесата имат красиво име…</p>
+        <h2 id="name">Хриси</h2>
+      </div>
+      <div class="rose-bloom" aria-hidden="true">
+        <div class="rose-aura"></div>
+        <img class="bud-fade" src="assets/bud.webp" alt="" draggable="false">
+        <img class="flower" src="assets/rose.webp" alt="" draggable="false">
+      </div>
+    </section>
+
+    <section class="scene" id="message" aria-hidden="true" inert>
+      <div class="story top">
+        <p>За един специален човек…<br>едно тайно послание.</p>
+      </div>
+      <button id="openLetter" class="envelope-button" type="button" aria-label="Отвори тайното писмо" disabled>
+        <span class="envelope-light" aria-hidden="true"></span>
+        <span class="envelope" aria-hidden="true">
+          <span class="envelope-back"></span>
+          <span class="letter-preview"><span>За Хриси</span><i></i><i></i><i></i></span>
+          <span class="env-front"></span><span class="env-left"></span><span class="env-right"></span>
+          <span class="env-flap"></span>
+          <span class="wax">♥</span>
+        </span>
+        <span class="action-label">Отвори писмото <span aria-hidden="true">♥</span></span>
+      </button>
+      <img class="letter-rose" src="assets/rose.webp" alt="" aria-hidden="true">
+    </section>
+
+    <section class="scene final-scene" id="final" aria-hidden="true" inert>
+      <article class="letter" aria-label="Поздравление за именния ден">
+        <div class="letter-head"><img src="assets/rose.webp" alt="Червена роза"><span aria-hidden="true">❦</span></div>
+        <h2>Честит имен ден,<br><em>Хриси!</em></h2>
+        <div class="letter-rule" aria-hidden="true"></div>
+        <p>Нека Коледа изпълни сърцето ти с топлина, душата ти с вълшебство, а живота ти с красиви моменти!</p>
+        <p>Бъди здрава, щастлива, обичана и все така очарователна!</p>
+        <p class="personal">И помни… понякога една твоя усмивка е достатъчна, за да направи нечий ден по-красив.</p>
+        <p class="mystery">От някого, за когото усмивката ти е малко коледно чудо…</p>
+        <div class="heart" aria-hidden="true">♥</div>
+      </article>
+    </section>
+    <div class="visually-hidden" id="announcement" role="status" aria-live="polite"></div>
+    <audio id="music" src="assets/music.mp3" preload="auto" loop></audio>
+    <noscript><div class="no-script">За да разцъфне розата, отвори картичката в браузър с включен JavaScript.</div></noscript>
+  </main>
+</body>
+</html>
